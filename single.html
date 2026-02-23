@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Future of Web Development | WPModern</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="./css/style.css" rel="stylesheet">
+</head>
+
+<body class="transition-colors duration-300 min-h-screen flex flex-col">
+    <!-- Header (Skipped logic for brevity, same as index.html) -->
+    <header
+        class="sticky top-0 z-40 w-full glass transition-all duration-300 border-b border-secondary-200 dark:border-secondary-800"
+        id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-500 to-accent flex items-center justify-center text-white font-bold text-xl shadow-lg transform group-hover:scale-105 transition-transform duration-300">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <span
+                            class="font-heading font-bold text-xl md:text-2xl tracking-tight mt-1 text-gradient">WPModern</span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm font-semibold text-secondary-900 dark:text-secondary-100 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Home</a>
+                    <a href="category.html"
+                        class="text-sm font-semibold text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Categories</a>
+                    <a href="#"
+                        class="text-sm font-medium text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Trending</a>
+                    <a href="#"
+                        class="text-sm font-medium text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">About
+                        Us</a>
+                </nav>
+                <div class="hidden md:flex items-center gap-4">
+                    <button id="theme-toggle"
+                        class="text-secondary-500 hover:text-primary-600 dark:text-secondary-400 dark:hover:text-primary-400 transition-colors p-2 rounded-full hover:bg-secondary-100 dark:hover:bg-secondary-800"
+                        aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:block"></i>
+                    </button>
+                    <a href="#"
+                        class="ml-2 inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-full shadow-sm text-sm font-medium text-white bg-primary-600 hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-all transform hover:-translate-y-0.5">
+                        Subscribe
+                    </a>
+                </div>
+                <div class="flex md:hidden items-center gap-2">
+                    <button id="theme-toggle-mobile"
+                        class="text-secondary-500 hover:text-primary-600 dark:text-secondary-400 dark:hover:text-primary-400 transition-colors p-2 rounded-full"
+                        aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:block"></i>
+                    </button>
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-secondary-400">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="flex-grow w-full py-8 md:py-12">
+
+        <!-- Article Header Component -->
+        <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 text-center">
+            <div class="flex items-center justify-center gap-3 mb-6">
+                <a href="category.html"
+                    class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-900 bg-primary-100 dark:bg-primary-900/40 dark:text-primary-400 rounded-full hover:bg-primary-200 dark:hover:bg-primary-900/60 transition-colors">Technology</a>
+                <span class="text-sm text-secondary-500 dark:text-secondary-400 flex items-center gap-1"><i
+                        class="fa-regular fa-clock"></i> 5 min read</span>
+            </div>
+
+            <h1
+                class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-secondary-900 dark:text-white mb-6 leading-tight">
+                The Future of Web Development: What to Expect in 2026
+            </h1>
+
+            <p
+                class="text-xl md:text-2xl text-secondary-600 dark:text-secondary-400 mb-8 max-w-3xl mx-auto leading-relaxed font-light">
+                Explore the cutting-edge frameworks, tools, and paradigms that are redefining how we build modern
+                applications for the web.
+            </p>
+
+            <div
+                class="flex items-center justify-center gap-6 pb-8 border-b border-secondary-200 dark:border-secondary-800">
+                <div class="flex items-center gap-3">
+                    <img src="https://i.pravatar.cc/150?img=33" alt="Author"
+                        class="w-12 h-12 rounded-full border-2 border-primary-500 p-0.5 object-cover">
+                    <div class="text-left">
+                        <div class="text-sm font-bold text-secondary-900 dark:text-white">Alex Johnson</div>
+                        <div class="text-xs text-secondary-500 dark:text-secondary-400">Senior Technical Editor</div>
+                    </div>
+                </div>
+                <div class="w-px h-8 bg-secondary-200 dark:bg-secondary-800"></div>
+                <div class="text-left">
+                    <div class="text-sm font-semibold text-secondary-900 dark:text-white">Published</div>
+                    <div class="text-xs text-secondary-500 dark:text-secondary-400">February 23, 2026</div>
+                </div>
+                <div class="hidden sm:flex gap-2 ml-4">
+                    <button
+                        class="w-10 h-10 rounded-full bg-secondary-100 dark:bg-secondary-800 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-primary-50 dark:hover:bg-primary-900/30 transition-all"><i
+                            class="fa-brands fa-twitter"></i></button>
+                    <button
+                        class="w-10 h-10 rounded-full bg-secondary-100 dark:bg-secondary-800 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-all"><i
+                            class="fa-brands fa-linkedin-in"></i></button>
+                    <button
+                        class="w-10 h-10 rounded-full bg-secondary-100 dark:bg-secondary-800 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-red-600 dark:hover:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/30 transition-all"><i
+                            class="fa-solid fa-bookmark"></i></button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Featured Image -->
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 lg:mb-16">
+            <figure class="relative rounded-2xl overflow-hidden shadow-lg group">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1200&h=800"
+                    alt="Web Development"
+                    class="w-full h-auto aspect-video object-cover transform group-hover:scale-105 transition-transform duration-700">
+                <figcaption
+                    class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent text-white text-sm text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    Photo by Unsplash / Modern web development workspace
+                </figcaption>
+            </figure>
+        </div>
+
+        <!-- Main Layout: Content + Sharing Sidebar -->
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+                <!-- Sticky Sharing Sidebar (Left side on desktop) -->
+                <div class="hidden lg:block lg:col-span-1">
+                    <div class="sticky top-32 flex flex-col items-center gap-4">
+                        <span class="text-xs font-bold text-secondary-500 uppercase rotate-180"
+                            style="writing-mode: vertical-rl;">Share</span>
+                        <div class="w-px h-12 bg-secondary-200 dark:bg-secondary-800"></div>
+                        <button
+                            class="w-10 h-10 rounded-full border border-secondary-200 dark:border-secondary-700 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 hover:border-primary-500 dark:hover:border-primary-500 transition-all"><i
+                                class="fa-brands fa-twitter"></i></button>
+                        <button
+                            class="w-10 h-10 rounded-full border border-secondary-200 dark:border-secondary-700 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-blue-600 dark:hover:text-blue-400 hover:border-blue-500 dark:hover:border-blue-500 transition-all"><i
+                                class="fa-brands fa-linkedin-in"></i></button>
+                        <button
+                            class="w-10 h-10 rounded-full border border-secondary-200 dark:border-secondary-700 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-blue-800 dark:hover:text-blue-600 hover:border-blue-800 dark:hover:border-blue-600 transition-all"><i
+                                class="fa-brands fa-facebook-f"></i></button>
+                        <button
+                            class="w-10 h-10 rounded-full border border-secondary-200 dark:border-secondary-700 flex items-center justify-center text-secondary-600 dark:text-secondary-400 hover:text-red-600 dark:hover:text-red-400 hover:border-red-500 dark:hover:border-red-500 transition-all mt-4"><i
+                                class="fa-regular fa-bookmark"></i></button>
+                    </div>
+                </div>
+
+                <!-- Typography Content Area -->
+                <div
+                    class="lg:col-span-9 prose prose-lg md:prose-xl prose-primary dark:prose-invert max-w-none prose-headings:font-heading prose-a:text-primary-600 dark:prose-a:text-primary-400 hover:prose-a:text-primary-500 prose-img:rounded-xl">
+
+                    <p>The landscape of web development is shifting at an unprecedented pace. As we navigate through
+                        2026, the paradigms that served us well in the early 2020s are being entirely redesigned. From
+                        zero-JavaScript runtime architectures to the ubiquity of AI-assisted code generation, developers
+                        are facing a new frontier.</p>
+
+                    <h2>The Rise of Edge Compute Everywhere</h2>
+                    <p>While serverless was the buzzword of the past decade, the new standard is executing logic
+                        directly at the edge, milliseconds away from the user. Frameworks have optimized their bundlers
+                        to separate static rendering from dynamic edge execution seamlessly.</p>
+
+                    <blockquote>
+                        <p>"The best request is the one that never hits your origin database. In 2026, if you aren't
+                            resolving compute at the edge, your application is structurally disadvantaged."</p>
+                    </blockquote>
+
+                    <h3>Zero-JS Default Frameworks</h3>
+                    <p>React Server Components began this trend, but now, the ecosystem has matured. The default for
+                        reading-heavy sites is zero JavaScript sent to the client. Hydration is no longer an
+                        afterthought; it is surgical. Interactive islands strictly control when JavaScript is allowed to
+                        execute.</p>
+
+                    <pre><code class="language-javascript">
+// Example of a 2026 surgical hydration component
+import { interactive } from '@framework/core';
+
+export default function CommentSection({ postId }) {
+  // This executes on the server
+  const initialComments = db.comments.find(postId);
+
+  // Only this specific interactive boundary is sent to the client
+  return (
+    &lt;div class="comments"&gt;
+      {initialComments.map(c =&gt; &lt;Comment readOnly data={c} /&gt;)}
+      &lt;interactive component={CommentForm} postId={postId} hydrateOn="visible" /&gt;
+    &lt;/div&gt;
+  );
+}
+            </code></pre>
+
+                    <h2>AI as a First-Class Citizen in UX</h2>
+                    <p>We've moved beyond chatbots. AI in 2026 web apps means deeply personalizing the UI state based on
+                        user history. It means predictive prefetching so accurate that network latency effectively feels
+                        like zero.</p>
+
+                    <ul>
+                        <li><strong>Generative UI:</strong> Components that design themselves based on the user's
+                            explicit intent.</li>
+                        <li><strong>Semantic Search native in browsers:</strong> Replacing keyword matching with
+                            vector-based database queries pushed directly to local client caches.</li>
+                        <li><strong>Automated Accessibility:</strong> AI agents that run in CI/CD, automatically fixing
+                            contrast and aria-label issues before a pull request is merged.</li>
+                    </ul>
+
+                    <p>The role of the frontend developer has evolved from translating Figma designs into code, to
+                        orchestrating data flows, prompting UI generators, and ensuring edge-case reliability. The
+                        future is bright, but it requires a fundamental shift in how we think about the browser as an
+                        operating environment.</p>
+
+                </div>
+
+                <!-- Bottom Meta & Tags (Desktop only sidebar right, or below content on mobile) -->
+                <div class="lg:col-span-2 hidden lg:block">
+                    <div class="sticky top-32">
+                        <h4
+                            class="text-sm font-bold text-secondary-900 dark:text-white uppercase tracking-wider mb-4 border-b border-secondary-200 dark:border-secondary-800 pb-2">
+                            Tags</h4>
+                        <div class="flex flex-col gap-2">
+                            <a href="#"
+                                class="text-sm text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400">#JavaScript</a>
+                            <a href="#"
+                                class="text-sm text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400">#Frameworks</a>
+                            <a href="#"
+                                class="text-sm text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400">#EdgeCompute</a>
+                            <a href="#"
+                                class="text-sm text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400">#AI</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Mobile Share & Tags (Visible only on small screens) -->
+            <div class="lg:hidden mt-8 pt-8 border-t border-secondary-200 dark:border-secondary-800">
+                <div
+                    class="flex flex-col sm:flex-row gap-6 justify-between items-center bg-secondary-50 dark:bg-secondary-800/50 p-6 rounded-2xl">
+                    <div class="flex items-center gap-3">
+                        <span class="font-bold text-secondary-900 dark:text-white">Share:</span>
+                        <button
+                            class="w-10 h-10 rounded-full bg-white dark:bg-secondary-800 shadow flex items-center justify-center text-primary-600"><i
+                                class="fa-brands fa-twitter"></i></button>
+                        <button
+                            class="w-10 h-10 rounded-full bg-white dark:bg-secondary-800 shadow flex items-center justify-center text-blue-600"><i
+                                class="fa-brands fa-linkedin-in"></i></button>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-2">
+                        <a href="#"
+                            class="px-3 py-1 bg-white dark:bg-secondary-800 shadow text-xs font-semibold text-secondary-600 dark:text-secondary-300 rounded-full">#JavaScript</a>
+                        <a href="#"
+                            class="px-3 py-1 bg-white dark:bg-secondary-800 shadow text-xs font-semibold text-secondary-600 dark:text-secondary-300 rounded-full">#EdgeCompute</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Author Bio Box -->
+            <div
+                class="mt-12 lg:mt-16 bg-white dark:bg-secondary-900 border border-secondary-200 dark:border-secondary-800 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-start shadow-sm">
+                <img src="https://i.pravatar.cc/150?img=33" alt="Alex Johnson"
+                    class="w-24 h-24 rounded-2xl object-cover shadow-md mx-auto md:mx-0">
+                <div class="flex-grow text-center md:text-left">
+                    <h3 class="text-2xl font-bold text-secondary-900 dark:text-white mb-2">Alex Johnson</h3>
+                    <p class="text-secondary-600 dark:text-secondary-400 mb-4 text-sm md:text-base leading-relaxed">
+                        Senior Technical Editor at WPModern. Alex has been coding since the days of IE6 and is
+                        passionate about exploring the intersection of modern frameworks, web performance, and emerging
+                        AI tools.
+                    </p>
+                    <div class="flex items-center justify-center md:justify-start gap-4">
+                        <a href="#"
+                            class="px-4 py-2 bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-400 font-medium text-sm rounded-lg hover:bg-primary-100 dark:hover:bg-primary-900/60 transition-colors">View
+                            all posts</a>
+                        <a href="#" class="text-secondary-400 hover:text-primary-600 transition-colors"><i
+                                class="fa-solid fa-globe text-lg"></i></a>
+                        <a href="#" class="text-secondary-400 hover:text-primary-600 transition-colors"><i
+                                class="fa-brands fa-twitter text-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Posts Section -->
+            <div class="mt-16 lg:mt-20 pt-12 border-t border-secondary-200 dark:border-secondary-800">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="text-2xl md:text-3xl font-bold text-secondary-900 dark:text-white">You might also like
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                    <!-- Article 1 -->
+                    <article
+                        class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="aspect-video overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600"
+                                alt="Post"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="text-xs font-bold uppercase tracking-wider text-primary-600 dark:text-primary-400 mb-2">
+                                Development</div>
+                            <h3 class="text-lg font-bold text-secondary-900 dark:text-white mb-2 line-clamp-2">
+                                <a href="#">Why TypeScript is Essential for Large-Scale Applications</a>
+                            </h3>
+                            <div class="flex items-center gap-2 mt-4">
+                                <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 22, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article
+                        class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <div class="aspect-video overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&q=80&w=600"
+                                alt="Post"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs font-bold uppercase tracking-wider text-red-600 dark:text-red-400 mb-2">
+                                Security</div>
+                            <h3 class="text-lg font-bold text-secondary-900 dark:text-white mb-2 line-clamp-2">
+                                <a href="#">Cybersecurity Best Practices Every Developer Should Know</a>
+                            </h3>
+                            <div class="flex items-center gap-2 mt-4">
+                                <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 21, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article
+                        class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 hidden md:block">
+                        <div class="aspect-video overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=600"
+                                alt="Post"
+                                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div
+                                class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2">
+                                Hardware</div>
+                            <h3 class="text-lg font-bold text-secondary-900 dark:text-white mb-2 line-clamp-2">
+                                <a href="#">The Ultimate Developer Workspace Setup Guide</a>
+                            </h3>
+                            <div class="flex items-center gap-2 mt-4">
+                                <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 20, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Site Footer (Skipped logic for brevity, same as index.html) -->
+    <footer class="bg-white dark:bg-secondary-900 border-t border-secondary-200 dark:border-secondary-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+
+                <div class="space-y-6">
+                    <a href="/" class="flex items-center gap-2">
+                        <div
+                            class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-500 to-accent flex items-center justify-center text-white font-bold text-sm">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <span class="font-heading font-bold text-xl text-secondary-900 dark:text-white">WPModern</span>
+                    </a>
+                    <p class="text-sm text-secondary-600 dark:text-secondary-400 leading-relaxed">
+                        A premium, modern, and lightning-fast WordPress frontend template utilizing best UI practices
+                        and modern development paradigms.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-secondary-900 dark:text-white mb-4 uppercase text-sm tracking-wider">
+                        Categories</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="category.html"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Technology</a>
+                        </li>
+                        <li><a href="category.html"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Development</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-secondary-900 dark:text-white mb-4 uppercase text-sm tracking-wider">
+                        Company</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">About
+                                Us</a></li>
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-secondary-900 dark:text-white mb-4 uppercase text-sm tracking-wider">Legal
+                    </h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Privacy
+                                Policy</a></li>
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Terms
+                                of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-12 pt-8 border-t border-secondary-200 dark:border-secondary-800 flex justify-between items-center text-sm text-secondary-500">
+                <p>&copy; 2026 WPModern Template. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggles = document.querySelectorAll('#theme-toggle, #theme-toggle-mobile');
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+        themeToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.theme = 'light';
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.theme = 'dark';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

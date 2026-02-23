@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technology News | WPModern</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="./css/style.css" rel="stylesheet">
+</head>
+
+<body class="transition-colors duration-300 min-h-screen flex flex-col">
+    <!-- Header (Skipped logic for brevity, same as index.html) -->
+    <header
+        class="sticky top-0 z-40 w-full glass transition-all duration-300 border-b border-secondary-200 dark:border-secondary-800"
+        id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-500 to-accent flex items-center justify-center text-white font-bold text-xl shadow-lg transform group-hover:scale-105 transition-transform duration-300">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <span
+                            class="font-heading font-bold text-xl md:text-2xl tracking-tight mt-1 text-gradient">WPModern</span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm font-semibold text-secondary-900 dark:text-secondary-100 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Home</a>
+                    <a href="category.html"
+                        class="text-sm font-semibold text-primary-600 dark:text-primary-400 transition-colors">Categories</a>
+                    <a href="#"
+                        class="text-sm font-medium text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Trending</a>
+                    <a href="#"
+                        class="text-sm font-medium text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">About
+                        Us</a>
+                </nav>
+                <div class="hidden md:flex items-center gap-4">
+                    <button id="theme-toggle"
+                        class="text-secondary-500 hover:text-primary-600 dark:text-secondary-400 dark:hover:text-primary-400 transition-colors p-2 rounded-full hover:bg-secondary-100 dark:hover:bg-secondary-800"
+                        aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:block"></i>
+                    </button>
+                    <a href="#"
+                        class="ml-2 inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-full shadow-sm text-sm font-medium text-white bg-primary-600 hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-all transform hover:-translate-y-0.5">
+                        Subscribe
+                    </a>
+                </div>
+                <div class="flex md:hidden items-center gap-2">
+                    <button id="theme-toggle-mobile"
+                        class="text-secondary-500 hover:text-primary-600 dark:text-secondary-400 dark:hover:text-primary-400 transition-colors p-2 rounded-full"
+                        aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:block"></i>
+                    </button>
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-secondary-400">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="flex-grow w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+
+        <!-- Category Header -->
+        <header
+            class="mb-12 md:mb-16 text-center max-w-3xl mx-auto border-b border-secondary-200 dark:border-secondary-800 pb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-secondary-900 dark:text-white mb-4">Technology</h1>
+            <p class="text-xl text-secondary-600 dark:text-secondary-400">
+                Stay updated with the latest trends, frameworks, and tools reshaping the tech industry and software
+                development lifecycle.
+            </p>
+        </header>
+
+        <!-- Archive Filter / Sub-categories (Optional) -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mb-12">
+            <a href="#"
+                class="px-5 py-2 rounded-full bg-primary-600 text-white font-medium shadow-md shadow-primary-500/30">All</a>
+            <a href="#"
+                class="px-5 py-2 rounded-full bg-white dark:bg-secondary-800 text-secondary-700 dark:text-secondary-300 font-medium hover:bg-secondary-100 dark:hover:bg-secondary-700 transition-colors border border-secondary-200 dark:border-secondary-700 shadow-sm">AI
+                & ML</a>
+            <a href="#"
+                class="px-5 py-2 rounded-full bg-white dark:bg-secondary-800 text-secondary-700 dark:text-secondary-300 font-medium hover:bg-secondary-100 dark:hover:bg-secondary-700 transition-colors border border-secondary-200 dark:border-secondary-700 shadow-sm">Web
+                Dev</a>
+            <a href="#"
+                class="px-5 py-2 rounded-full bg-white dark:bg-secondary-800 text-secondary-700 dark:text-secondary-300 font-medium hover:bg-secondary-100 dark:hover:bg-secondary-700 transition-colors border border-secondary-200 dark:border-secondary-700 shadow-sm">Mobile</a>
+            <a href="#"
+                class="px-5 py-2 rounded-full bg-white dark:bg-secondary-800 text-secondary-700 dark:text-secondary-300 font-medium hover:bg-secondary-100 dark:hover:bg-secondary-700 transition-colors border border-secondary-200 dark:border-secondary-700 shadow-sm">Cloud</a>
+        </div>
+
+        <!-- Article Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+
+            <!-- Post 1 -->
+            <article
+                class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <a href="single.html" class="block aspect-video overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600"
+                        alt="Tech"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </a>
+                <div class="p-6 flex flex-col flex-grow">
+                    <a href="#"
+                        class="text-xs font-bold uppercase tracking-wider text-primary-600 dark:text-primary-400 mb-3 block">Web
+                        Dev</a>
+                    <h2
+                        class="text-xl font-bold text-secondary-900 dark:text-white mb-3 line-clamp-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                        <a href="single.html">The Future of Web Development: What to Expect in 2026</a>
+                    </h2>
+                    <p class="text-secondary-600 dark:text-secondary-400 text-sm mb-6 line-clamp-3">
+                        Explore the cutting-edge frameworks, tools, and paradigms that are redefining how we build
+                        modern applications for the web.
+                    </p>
+                    <div
+                        class="mt-auto flex items-center justify-between pt-4 border-t border-secondary-100 dark:border-secondary-800">
+                        <div class="flex items-center gap-2">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="Author" class="w-8 h-8 rounded-full">
+                            <span class="text-sm font-semibold text-secondary-900 dark:text-white">Alex Johnson</span>
+                        </div>
+                        <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 23</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article
+                class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <a href="single.html" class="block aspect-video overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600"
+                        alt="Tech"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </a>
+                <div class="p-6 flex flex-col flex-grow">
+                    <a href="#"
+                        class="text-xs font-bold uppercase tracking-wider text-primary-600 dark:text-primary-400 mb-3 block">Development</a>
+                    <h2
+                        class="text-xl font-bold text-secondary-900 dark:text-white mb-3 line-clamp-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                        <a href="single.html">Why TypeScript is Essential for Large-Scale Applications</a>
+                    </h2>
+                    <p class="text-secondary-600 dark:text-secondary-400 text-sm mb-6 line-clamp-3">
+                        Discover how static typing, advanced IDE support, and modern tooling can drastically reduce bugs
+                        and improve developer productivity.
+                    </p>
+                    <div
+                        class="mt-auto flex items-center justify-between pt-4 border-t border-secondary-100 dark:border-secondary-800">
+                        <div class="flex items-center gap-2">
+                            <img src="https://i.pravatar.cc/150?img=11" alt="Author" class="w-8 h-8 rounded-full">
+                            <span class="text-sm font-semibold text-secondary-900 dark:text-white">David Smith</span>
+                        </div>
+                        <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 22</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article
+                class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <a href="single.html" class="block aspect-video overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&q=80&w=600"
+                        alt="Tech"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </a>
+                <div class="p-6 flex flex-col flex-grow">
+                    <a href="#"
+                        class="text-xs font-bold uppercase tracking-wider text-red-600 dark:text-red-400 mb-3 block">Security</a>
+                    <h2
+                        class="text-xl font-bold text-secondary-900 dark:text-white mb-3 line-clamp-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                        <a href="single.html">Cybersecurity Best Practices Every Developer Should Know</a>
+                    </h2>
+                    <p class="text-secondary-600 dark:text-secondary-400 text-sm mb-6 line-clamp-3">
+                        From input validation to secure headers, learn the fundamental security implementations to
+                        protect your application.
+                    </p>
+                    <div
+                        class="mt-auto flex items-center justify-between pt-4 border-t border-secondary-100 dark:border-secondary-800">
+                        <div class="flex items-center gap-2">
+                            <img src="https://i.pravatar.cc/150?img=47" alt="Author" class="w-8 h-8 rounded-full">
+                            <span class="text-sm font-semibold text-secondary-900 dark:text-white">Emma Watson</span>
+                        </div>
+                        <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 21</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 4 -->
+            <article
+                class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <a href="single.html" class="block aspect-video overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=600"
+                        alt="Tech"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                </a>
+                <div class="p-6 flex flex-col flex-grow">
+                    <a href="#"
+                        class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-3 block">Hardware</a>
+                    <h2
+                        class="text-xl font-bold text-secondary-900 dark:text-white mb-3 line-clamp-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                        <a href="single.html">The Ultimate Developer Workspace Setup Guide</a>
+                    </h2>
+                    <p class="text-secondary-600 dark:text-secondary-400 text-sm mb-6 line-clamp-3">
+                        Ergonomics meets productivity. See how top professionals configure their monitors, keyboards,
+                        and office environment.
+                    </p>
+                    <div
+                        class="mt-auto flex items-center justify-between pt-4 border-t border-secondary-100 dark:border-secondary-800">
+                        <div class="flex items-center gap-2">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="Author" class="w-8 h-8 rounded-full">
+                            <span class="text-sm font-semibold text-secondary-900 dark:text-white">Chris Doe</span>
+                        </div>
+                        <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 20</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 5 -->
+            <article
+                class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <a href="single.html" class="block aspect-[16/10] overflow-hidden relative">
+                    <div
+                        class="w-full h-full bg-secondary-100 dark:bg-secondary-800 flex items-center justify-center transform group-hover:scale-105 transition-transform duration-500">
+                        <i class="fa-solid fa-code text-6xl text-secondary-300 dark:text-secondary-600"></i>
+                    </div>
+                </a>
+                <div class="p-6 flex flex-col flex-grow">
+                    <a href="#"
+                        class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 mb-3 block">Frameworks</a>
+                    <h2
+                        class="text-xl font-bold text-secondary-900 dark:text-white mb-3 line-clamp-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                        <a href="single.html">Comparing Next.js and Remix for Enterprise E-commerce</a>
+                    </h2>
+                    <p class="text-secondary-600 dark:text-secondary-400 text-sm mb-6 line-clamp-3">
+                        An in-depth analysis of routing patterns, edge capabilities, and data loading strategies across
+                        the top React frameworks.
+                    </p>
+                    <div
+                        class="mt-auto flex items-center justify-between pt-4 border-t border-secondary-100 dark:border-secondary-800">
+                        <div class="flex items-center gap-2">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="Author" class="w-8 h-8 rounded-full">
+                            <span class="text-sm font-semibold text-secondary-900 dark:text-white">Alex Johnson</span>
+                        </div>
+                        <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 18</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 6 -->
+            <article
+                class="group relative bg-white dark:bg-secondary-900 rounded-2xl overflow-hidden shadow-sm border border-secondary-100 dark:border-secondary-800 hover:shadow-xl transition-all duration-300 flex flex-col h-full">
+                <a href="single.html" class="block aspect-[16/10] overflow-hidden relative">
+                    <div
+                        class="w-full h-full bg-secondary-100 dark:bg-secondary-800 flex items-center justify-center transform group-hover:scale-105 transition-transform duration-500">
+                        <i class="fa-solid fa-diagram-project text-6xl text-secondary-300 dark:text-secondary-600"></i>
+                    </div>
+                </a>
+                <div class="p-6 flex flex-col flex-grow">
+                    <a href="#"
+                        class="text-xs font-bold uppercase tracking-wider text-green-600 dark:text-green-400 mb-3 block">Architecture</a>
+                    <h2
+                        class="text-xl font-bold text-secondary-900 dark:text-white mb-3 line-clamp-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                        <a href="single.html">Micro-Frontends: When is the Complexity Worth It?</a>
+                    </h2>
+                    <p class="text-secondary-600 dark:text-secondary-400 text-sm mb-6 line-clamp-3">
+                        Scaling large development teams requires separation of concerns, but at what cost to bundle
+                        sizes and caching?
+                    </p>
+                    <div
+                        class="mt-auto flex items-center justify-between pt-4 border-t border-secondary-100 dark:border-secondary-800">
+                        <div class="flex items-center gap-2">
+                            <img src="https://i.pravatar.cc/150?img=11" alt="Author" class="w-8 h-8 rounded-full">
+                            <span class="text-sm font-semibold text-secondary-900 dark:text-white">David Smith</span>
+                        </div>
+                        <span class="text-xs text-secondary-500 dark:text-secondary-400">Feb 15</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Pagination Section -->
+        <nav class="flex justify-center mb-8" aria-label="Pagination">
+            <ul class="inline-flex items-center -space-x-px gap-2">
+                <li>
+                    <a href="#"
+                        class="flex items-center justify-center w-10 h-10 rounded-full text-secondary-500 bg-white dark:bg-secondary-900 border border-secondary-200 dark:border-secondary-700 hover:bg-secondary-50 dark:hover:bg-secondary-800 hover:text-secondary-700 dark:hover:text-white transition-colors"
+                        aria-label="Previous">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="flex items-center justify-center w-10 h-10 rounded-full bg-primary-600 text-white shadow-md font-semibold text-sm"
+                        aria-current="page">1</a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="flex items-center justify-center w-10 h-10 rounded-full text-secondary-700 dark:text-secondary-300 bg-white dark:bg-secondary-900 border border-secondary-200 dark:border-secondary-700 hover:bg-secondary-50 dark:hover:bg-secondary-800 font-semibold text-sm transition-colors">2</a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="flex items-center justify-center w-10 h-10 rounded-full text-secondary-700 dark:text-secondary-300 bg-white dark:bg-secondary-900 border border-secondary-200 dark:border-secondary-700 hover:bg-secondary-50 dark:hover:bg-secondary-800 font-semibold text-sm transition-colors">3</a>
+                </li>
+                <li>
+                    <span class="flex items-center justify-center w-8 h-10 text-secondary-500">...</span>
+                </li>
+                <li>
+                    <a href="#"
+                        class="flex items-center justify-center w-10 h-10 rounded-full text-secondary-700 dark:text-secondary-300 bg-white dark:bg-secondary-900 border border-secondary-200 dark:border-secondary-700 hover:bg-secondary-50 dark:hover:bg-secondary-800 font-semibold text-sm transition-colors">12</a>
+                </li>
+                <li>
+                    <a href="#"
+                        class="flex items-center justify-center w-10 h-10 rounded-full text-secondary-500 bg-white dark:bg-secondary-900 border border-secondary-200 dark:border-secondary-700 hover:bg-secondary-50 dark:hover:bg-secondary-800 hover:text-secondary-700 dark:hover:text-white transition-colors"
+                        aria-label="Next">
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </main>
+
+    <!-- Site Footer (Skipped logic for brevity, same as index.html) -->
+    <footer class="bg-white dark:bg-secondary-900 border-t border-secondary-200 dark:border-secondary-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+
+                <div class="space-y-6">
+                    <a href="/" class="flex items-center gap-2">
+                        <div
+                            class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-500 to-accent flex items-center justify-center text-white font-bold text-sm">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <span class="font-heading font-bold text-xl text-secondary-900 dark:text-white">WPModern</span>
+                    </a>
+                    <p class="text-sm text-secondary-600 dark:text-secondary-400 leading-relaxed">
+                        A premium, modern, and lightning-fast WordPress frontend template utilizing best UI practices
+                        and modern development paradigms.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-secondary-900 dark:text-white mb-4 uppercase text-sm tracking-wider">
+                        Categories</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="category.html"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Technology</a>
+                        </li>
+                        <li><a href="category.html"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Development</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-secondary-900 dark:text-white mb-4 uppercase text-sm tracking-wider">
+                        Company</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">About
+                                Us</a></li>
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-secondary-900 dark:text-white mb-4 uppercase text-sm tracking-wider">Legal
+                    </h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Privacy
+                                Policy</a></li>
+                        <li><a href="#"
+                                class="text-secondary-600 dark:text-secondary-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium">Terms
+                                of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="mt-12 pt-8 border-t border-secondary-200 dark:border-secondary-800 flex justify-between items-center text-sm text-secondary-500">
+                <p>&copy; 2026 WPModern Template. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggles = document.querySelectorAll('#theme-toggle, #theme-toggle-mobile');
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+        themeToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.theme = 'light';
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.theme = 'dark';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
